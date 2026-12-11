@@ -10,22 +10,24 @@ export function Header() {
   return (
     <header className={styles.header}>
       <div className={styles.container}>
-        <a href="#home" className={styles.logo}>
-          SkillFlow
-        </a>
+          <a href="#home" className={styles.logo}>
+            SkillFlow
+          </a>
 
-        {/* Десктопна навігація (1440px) */}
-        <nav className={styles.desktopNav} aria-label="Головна навігація">
-          <NavigationItem href="#about">About</NavigationItem>
-          <NavigationItem href="#courses" active>Courses</NavigationItem>
-          <NavigationItem href="#contacts">Contacts</NavigationItem>
-        </nav>
+          {/* Десктопна навігація (1440px) */}
+          <div className={styles.rightGroup}>
+            <nav className={styles.desktopNav} aria-label="Головна навігація">
+              <NavigationItem href="#about">About</NavigationItem>
+              <NavigationItem href="#courses">Courses</NavigationItem>
+              <NavigationItem href="#contacts">Contacts</NavigationItem>
+            </nav>
 
-        <div className={styles.desktopActions}>
-          <ThemeToggle />
-          <Button variant="secondary" size="sm">Log in</Button>
-          <Button variant="primary" size="sm">Sign in</Button>
-        </div>
+            <div className={styles.desktopActions}>
+              <ThemeToggle />
+              <Button variant="secondary" size="sm">Log in</Button>
+              <Button variant="primary" size="sm">Sign in</Button>
+            </div>
+          </div>
 
         {/* Мобільна панель (360px) */}
         <div className={styles.mobileControls}>

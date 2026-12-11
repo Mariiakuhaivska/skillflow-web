@@ -1,0 +1,171 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-page);
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-48);
+  padding-bottom: var(--space-80);
+}
+
+/* Hero з фоновим зображенням */
+.hero {
+  position: relative;
+  min-height: var(--hero-min-height);
+  padding: var(--space-64) var(--space-24);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background-color: var(--hero-overlay);
+  pointer-events: none;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  max-width: var(--hero-content-max-width);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-24);
+}
+
+.heroTitle {
+  font-size: var(--font-size-hero);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--text-on-accent);
+}
+
+.heroSubtitle {
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-base);
+  color: var(--text-on-accent);
+}
+
+.heroAction {
+  width: 100%;
+  max-width: var(--hero-cta-min-width);
+  margin-top: var(--space-8);
+}
+
+/* Плавний перехід нижнього краю банера у фон сторінки */
+.heroBottomFade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--hero-fade-height);
+  background: linear-gradient(to bottom, transparent, var(--bg-page));
+  pointer-events: none;
+}
+
+/* Sections */
+.section {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+}
+
+.coursesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-24);
+}
+
+.sectionHeading {
+  text-align: center;
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
+}
+
+/* About */
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: var(--space-48);
+}
+
+.aboutImage {
+  width: 100%;
+  height: var(--about-image-height);
+  object-fit: cover;
+  border-radius: var(--radius-16);
+  background-color: var(--bg-subtle);
+}
+
+.aboutContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.aboutTitle {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--text-primary);
+}
+
+.aboutText {
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-base);
+  color: var(--text-secondary);
+}
+
+/* Mobile 360px */
+@media (max-width: 768px) {
+  .main {
+    gap: var(--space-32);
+    padding-bottom: var(--space-48);
+  }
+
+  .hero {
+    min-height: var(--hero-mobile-min-height);
+    padding: var(--space-48) var(--space-16);
+  }
+
+  .heroTitle {
+    font-size: var(--font-size-2xl);
+  }
+
+  .heroSubtitle {
+    font-size: var(--font-size-md);
+  }
+
+  .section {
+    padding: 0 var(--space-16);
+    gap: var(--space-24);
+  }
+
+  .coursesGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-16);
+  }
+
+  .aboutGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-24);
+  }
+}

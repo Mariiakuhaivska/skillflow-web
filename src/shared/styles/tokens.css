@@ -66,6 +66,23 @@
   --card-cover-height: 160px;
   --header-height: 72px;
 
+/* Hero & Layout Tokens */
+  --hero-min-height: 640px;
+  --hero-mobile-min-height: 460px;
+  --hero-content-max-width: 680px;
+  --hero-cta-min-width: 280px;
+  --hero-overlay-light: rgba(15, 23, 42, 0.08);
+  --hero-overlay-dark: rgba(15, 23, 42, 0.55);
+  --hero-fade-height: 120px;
+
+  --about-image-height: 360px;
+  --card-cover-height: 160px;
+  --z-header: 100;
+  --z-overlay: 200;
+
+  /* Light theme hero overlay */
+  --hero-overlay: var(--hero-overlay-light);
+
   /* =========================================
      2. SEMANTICS — LIGHT THEME (За замовчуванням)
      ========================================= */
@@ -107,4 +124,5 @@
 
   --status-error: var(--red-400);
   --status-success: var(--green-400);
+  --hero-overlay: var(--hero-overlay-dark);
 }
