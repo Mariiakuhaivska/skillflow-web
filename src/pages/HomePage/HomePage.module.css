@@ -9,7 +9,7 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: var(--space-48);
+  gap: var(--space-80);
   padding-bottom: var(--space-80);
 }
 
@@ -53,7 +53,9 @@
 }
 
 .heroSubtitle {
-  font-size: var(--font-size-lg);
+  max-width: var(--hero-subtitle-max-width);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
   line-height: var(--line-height-base);
   color: var(--text-on-accent);
 }
