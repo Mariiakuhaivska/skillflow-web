@@ -96,7 +96,7 @@ export function HomePage() {
         <section id="about" className={styles.section}>
           <div className={styles.aboutGrid}>
             <img
-              src={`${import.meta.env.BASE_URL}images/about.jpg`}
+              src={`${import.meta.env.BASE_URL}images/about-team.jpg`}
               alt="Студенти навчаються на платформі SkillFlow"
               className={styles.aboutImage}
             />
