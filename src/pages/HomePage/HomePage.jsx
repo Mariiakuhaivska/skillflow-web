@@ -13,7 +13,7 @@ const BEGINNER_COURSES = [
       'Навчіться створювати інтерфейси, дизайн-системи та інтерактивні прототипи з нуля',
     lessonsCount: '5 уроків',
     duration: '3 тижні',
-    imageUrl: '/images/course-figma.png',
+    imageUrl: `${import.meta.env.BASE_URL}images/course-figma.png`,
   },
   {
     id: 'html-css',
@@ -23,7 +23,7 @@ const BEGINNER_COURSES = [
       'Опануйте сучасну семантичну верстку, Flexbox, Grid та адаптацію сайтів під мобільні пристрої',
     lessonsCount: '10 уроків',
     duration: '4 тижні',
-    imageUrl: '/images/course-html.png',
+    imageUrl: `${import.meta.env.BASE_URL}images/course-html.png`,
   },
   {
     id: 'graphic-design',
@@ -33,7 +33,7 @@ const BEGINNER_COURSES = [
       'Розробіть свій перший логотип, підберіть шрифтові пари та створіть брендбук з нуля',
     lessonsCount: '6 уроків',
     duration: '3 тижні',
-    imageUrl: '/images/course-graphic.png',
+    imageUrl: `${import.meta.env.BASE_URL}images/course-graphic.png`,
   },
 ];
 
@@ -44,10 +44,12 @@ export function HomePage() {
 
       <main className={styles.main}>
         {/* 1. Hero Section із фоновим зображенням з макета */}
-        <section
-          className={styles.hero}
-          style={{ backgroundImage: "url('/images/hero-bg.jpg')" }}
-        >
+         <section
+         className={styles.hero}
+         style={{
+          backgroundImage: `url(${import.meta.env.BASE_URL}images/hero-bg.jpg)`,
+          }}
+          >
           <div className={styles.heroOverlay} />
 
           <div className={styles.heroContent}>
@@ -94,7 +96,7 @@ export function HomePage() {
         <section id="about" className={styles.section}>
           <div className={styles.aboutGrid}>
             <img
-              src="/images/about-team.png"
+              src={`${import.meta.env.BASE_URL}images/about.jpg`}
               alt="Студенти навчаються на платформі SkillFlow"
               className={styles.aboutImage}
             />
